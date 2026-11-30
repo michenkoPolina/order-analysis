@@ -1,1 +1,2 @@
-
+order_id,person_id,order_date,status,total_amount,currency,payment_method,shipping_method,notes
+1,100,"2023-01-01","Delivered","INVALID_PRICE","USD","paypal","fedex",""
